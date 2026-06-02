@@ -236,10 +236,10 @@ NixVectorRouting<T>::GetNixVector(Ptr<Node> source, IpAddress dest, Ptr<NetDevic
         //if (BFS(NodeList::GetNNodes(), source, destNode, parentVector, oif))
         if (Custo_BFS(NodeList::GetNNodes(), source, destNode, parentVector, oif)) 
         {
-            for(long unsigned int i =0; i < parentVector.size(); i++){
+            /* for(long unsigned int i =0; i < parentVector.size(); i++){
                 uint32_t nodeID = parentVector.at(i)->GetId();
                 NS_LOG_INFO(" BFS : Node ID " << nodeID);
-            }
+            } */
             std::cout << "\n";
             if (BuildNixVector(parentVector, source->GetId(), destNode->GetId(), nixVector))
             {
